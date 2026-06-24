@@ -1,0 +1,8 @@
+E:\aaaaaaa\Hola\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.exe.config
+E:\aaaaaaa\Hola\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.exe
+E:\aaaaaaa\Hola\ProyectoFinal\ProyectoFinal\bin\Debug\ProyectoFinal.pdb
+E:\aaaaaaa\Hola\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.AssemblyReference.cache
+E:\aaaaaaa\Hola\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.csproj.CoreCompileInputs.cache
+E:\aaaaaaa\Hola\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.exe
+E:\aaaaaaa\Hola\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.pdb
+E:\aaaaaaa\Hola\ProyectoFinal\ProyectoFinal\obj\Debug\ProyectoFinal.exe.config
